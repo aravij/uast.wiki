@@ -4,7 +4,7 @@
 
 [story of cppast](https://foonathan.net/2017/04/cppast/)
 
-- [Standardese](https://github.com/standardese/standardese)
+- [Standardese](https://github.com/standardese/standardese) (Doxygen alternative)
 
 ## Clang
 
