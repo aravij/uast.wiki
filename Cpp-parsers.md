@@ -17,3 +17,7 @@
 ## gccxml
 
 [gccxml](http://gccxml.github.io/HTML/Index.html) (XML representation of C++)
+
+## Elsa
+
+[Elsa project](http://scottmcpeak.com/elkhound/sources/elsa/)
