@@ -8,7 +8,7 @@
 
 ## Clang
 
-[Clang](https://clang.llvm.org/)
+[Clang website](https://clang.llvm.org/)
 
 ## Doxygen
 
