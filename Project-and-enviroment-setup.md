@@ -16,5 +16,8 @@ It is very easy to fully setup the project. For example, the setting up for CLio
 1. Clone repository
 2. Open the root folder via option "Open as CLion project"
 3. Wait until CMake load project - you can run tests with default run configuration (Debug)
-4. By adding new build & run configuration (File > Settings... > Build, Execution, Deployment > CMake > Add) with 
-**`-DCMAKE_BUILD_TYPE=ASAN`** in cmake options field
+4. By adding new build & run configuration (File > Settings... > Build, Execution, Deployment > CMake > Add) with
+
+**`-DCMAKE_BUILD_TYPE=ASAN`** 
+
+in cmake options field
