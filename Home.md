@@ -5,6 +5,8 @@ Welcome to the UAST wiki!
  * [Road map](https://github.com/aravij/uast/wiki/UAST-Road-map)
 
 ## Technical reports
+### For developers
+ * [Setup] (https://github.com/aravij/uast/wiki/Project-and-enviroment-setup)
 
 ### External Parsers
  * [C++](https://github.com/aravij/uast/wiki/Cpp-parsers)
