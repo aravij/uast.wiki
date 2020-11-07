@@ -8,7 +8,9 @@
 
 ## Clang
 
-[Clang website](https://clang.llvm.org/)
+[Clang AST introduction website](https://clang.llvm.org/docs/IntroductionToTheClangAST.html)
+
+`clang -Xclang -ast-dump path/to/the/source.cpp`
 
 ## DMS
 
