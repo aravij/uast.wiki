@@ -20,4 +20,6 @@ It is very easy to fully setup the project. For example, the setting up for CLio
 
 **`-DCMAKE_BUILD_TYPE=ASAN`** 
 
-in cmake options field
+in cmake options field. Note: if the version of WSL or of Ubunto on WSL is quite old, better use _gold_ linker by adding one more flag
+
+**`-DCMAKE_EXE_LINKER_FLAGS=-fuse-ld=gold`** 
