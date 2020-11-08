@@ -6,20 +6,37 @@
 
 - [Standardese](https://github.com/standardese/standardese) (Doxygen alternative)
 
+### Missing features
+- Support modification of parsed entities: they're currently all immutable, need to find a decent way of implementing that
+- Full support for expressions: currently only literal expressions are exposed;
+- Support for statements: currently function bodies aren't parsed at all;
+- Support for member specialization: members of a template can be specialized separately, this is not supported.
+
+
 ## Clang
 
 [Clang AST introduction website](https://clang.llvm.org/docs/IntroductionToTheClangAST.html)
 
-`clang -Xclang -ast-dump path/to/the/source.cpp`
+Powerful C/C++ parser that is mostly recommended on internet. 
+
+`clang -Xclang -ast-dump /path/to/the/source.cpp` (make sure it doesn't contain `bits/stdc++.h` include :sweat_smile:)
 
 ## DMS
 
 [DMS](http://www.semanticdesigns.com/Products/FrontEnds/CppFrontEnd.html)
 
-## gccxml
+Not opensource :pensive:  
 
-[gccxml](http://gccxml.github.io/HTML/Index.html) (XML representation of C++)
+## CastXML
 
-## Elsa
+[CastXML](https://github.com/CastXML/CastXML) (XML representation of C++ AST)
 
-[Elsa project](http://scottmcpeak.com/elkhound/sources/elsa/)
+Some features such as function bodies or templates representation have not been implemented because the driving project for which CastXML was written had no need for them.
+
+
+***
+
+After all I decided to use Clang AST for parsing C++ code. It has solid advantages such as:
+- Detailed documentation
+- Clang support
+- Community
