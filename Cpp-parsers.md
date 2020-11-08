@@ -1,8 +1,6 @@
-## Cppast project
+## [Cppast project](https://github.com/foonathan/cppast)
 
-[cppast](https://github.com/foonathan/cppast)
-
-[story of cppast](https://foonathan.net/2017/04/cppast/)
+[Story of cppast](https://foonathan.net/2017/04/cppast/)
 
 - [Standardese](https://github.com/standardese/standardese) (Doxygen alternative)
 
@@ -13,23 +11,19 @@
 - Support for member specialization: members of a template can be specialized separately, this is not supported.
 
 
-## Clang
-
-[Clang AST introduction website](https://clang.llvm.org/docs/IntroductionToTheClangAST.html)
+## [Clang AST](https://clang.llvm.org/docs/IntroductionToTheClangAST.html)
 
 Powerful C/C++ parser that is mostly recommended on internet. 
 
 `clang -Xclang -ast-dump /path/to/the/source.cpp` (make sure it doesn't contain `bits/stdc++.h` include :sweat_smile:)
 
-## DMS
-
-[DMS](http://www.semanticdesigns.com/Products/FrontEnds/CppFrontEnd.html)
+## [DMS](http://www.semanticdesigns.com/Products/FrontEnds/CppFrontEnd.html)
 
 Not opensource :pensive:  
 
-## CastXML
+## [CastXML](https://github.com/CastXML/CastXML)
 
-[CastXML](https://github.com/CastXML/CastXML) (XML representation of C++ AST)
+XML representation of C++ AST
 
 Some features such as function bodies or templates representation have not been implemented because the driving project for which CastXML was written had no need for them.
 
