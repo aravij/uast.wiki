@@ -29,4 +29,6 @@ If you use Windows and want to use ASAN, you would need to install WSL. Here are
 2. [Installing the latest CMake on Ubuntu 18.04](https://graspingtech.com/upgrade-cmake/)
 3. [Upgrading С/С++ GCC compiler on Ubuntu](http://www.riccardomariabianchi.com/updating-gcc-on-ubuntu.html)
 4. [How to use WSL in CLion](https://www.jetbrains.com/help/clion/how-to-use-wsl-development-environment-in-clion.html)
- 
+
+## Run linter
+... 
