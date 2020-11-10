@@ -23,6 +23,11 @@ It is very easy to fully setup the project. For example, the setting up for CLio
 in cmake options field. Note: if the version of WSL or of Ubunto on WSL is quite old, better use _gold_ linker by adding one more flag
 
 **`-DCMAKE_EXE_LINKER_FLAGS=-fuse-ld=gold`** 
+5. It's a good practice, when you are adding new source files to the CMakeList of the project, to do it this way:
+
+Add file to the list in variable `SOURCE_LIB` or `SOURCE_TESTS`, not straightly in add_executable() command.
+
+For example `set(SOURCE_LIB uast.h uast_stub.cpp)` or `set(SOURCE_TESTS test_uast.cpp catch.hpp)`
 
 If you use Windows and want to use ASAN, you would need to install WSL. Here are some links for installation and configuring WSL. **Pay attention to point 2 and 3**, because CMake and C/C++ compiler, which you get with help of **`apt-get`**, can be too old (gcc-7 and CMake 3.8 or later required):
 1. [Windows Subsystem for Linux Installation Guide for Windows 10](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
