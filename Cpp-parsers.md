@@ -34,3 +34,5 @@ After all I decided to use Clang AST for parsing C++ code. It has solid advantag
 - Detailed documentation
 - Clang support
 - Community
+
+![AST output (include AST omitted)](https://images.app.goo.gl/NiaBVtBjudbSZ84w8)
