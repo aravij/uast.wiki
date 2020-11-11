@@ -35,4 +35,21 @@ After all I decided to use Clang AST for parsing C++ code. It has solid advantag
 - Clang support
 - Community
 
-![AST output (include AST omitted)](https://images.app.goo.gl/NiaBVtBjudbSZ84w8)
+## Example: 
+
+```cpp
+#include <iostream>
+
+using namespace std;
+
+#define ll long long
+
+int main() {
+    int a;
+    cin >> a;
+    cout << a + 1;
+    return 0;
+}
+```
+
+![AST output (include AST omitted)](https://cdn1.savepice.ru/uploads/2020/11/11/2a5706af13e3301a5b42b971c97d25fe-full.png)
