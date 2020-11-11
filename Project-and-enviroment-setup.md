@@ -38,3 +38,7 @@ If you use Windows and want to use ASAN, you would need to install WSL. Here are
 ## Run linter
 In this project, we are going to use Cpplint. 
 Installation instructions for [Windows](https://stackoverflow.com/questions/29111818/how-to-install-cpplint-on-windows) and [Linux](https://pypi.org/project/cpplint/) are attached.
+We use the next command to check your code:  
+```
+cpplint --recursive --exclude=source/catch.hpp --exclude=source/*/test* --exclude=source/test* --filter=-legal/copyright,-build/include_subdir,-whitespace/ending_newline source/* 
+```
