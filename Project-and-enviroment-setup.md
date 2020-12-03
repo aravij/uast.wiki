@@ -34,6 +34,11 @@ If you use Windows and want to use ASAN, you would need to install WSL. Here are
 2. [Installing the latest CMake on Ubuntu 18.04](https://graspingtech.com/upgrade-cmake/)
 3. [Upgrading С/С++ GCC compiler on Ubuntu](http://www.riccardomariabianchi.com/updating-gcc-on-ubuntu.html)
 4. [How to use WSL in CLion](https://www.jetbrains.com/help/clion/how-to-use-wsl-development-environment-in-clion.html)
+## Run tests
+We decided to use [Catch2](https://github.com/catchorg/Catch2/tree/v2.x) for testing. You can install via conan. For this purpose:
+0. [Install conan](https://conan.io/downloads.html), better via pip for linux, and via special installer for Windows
+1. Run `conan install ..` in everfy `cmake-build-*` dirrectory (script intall-for-all-configs.sh) do it for all default configs automatically
+That's all. It will download Catch 2
 
 ## Run linter
 In this project, we are going to use Cpplint. 
