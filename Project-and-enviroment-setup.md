@@ -37,9 +37,9 @@ If you use Windows and want to use ASAN, you would need to install WSL. Here are
 
 ## Run tests
 We decided to use [Catch2](https://github.com/catchorg/Catch2/tree/v2.x) for testing. You can install via conan. For this purpose:
-0. [Install conan](https://conan.io/downloads.html), better via pip for linux, and via special installer for Windows
+1. [Install conan](https://conan.io/downloads.html), better via pip for linux, and via special installer for Windows
 UPD: [better instruction](https://github.com/conan-io/conan)
-1. Run `conan install ..` in everfy `cmake-build-*` dirrectory (script intall-for-all-configs.sh) do it for all default configs automatically
+2. Run `conan install ..` in everfy `cmake-build-*` dirrectory (script intall-for-all-configs.sh) do it for all default configs automatically
 That's all. It will download Catch 2
 
 ## Run linter
